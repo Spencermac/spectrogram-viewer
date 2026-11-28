@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/spencer/spectrogram-viewer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
