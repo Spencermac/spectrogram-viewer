@@ -1,3 +1,0 @@
-/home/spencer/spectrogram-viewer/build/CMakeFiles/spectrogram.dir
-/home/spencer/spectrogram-viewer/build/CMakeFiles/edit_cache.dir
-/home/spencer/spectrogram-viewer/build/CMakeFiles/rebuild_cache.dir

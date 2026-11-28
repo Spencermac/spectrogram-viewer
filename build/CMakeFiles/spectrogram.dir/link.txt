@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/spectrogram.dir/link.d CMakeFiles/spectrogram.dir/src/main.cpp.o -o spectrogram
