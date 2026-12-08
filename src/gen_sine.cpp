@@ -7,7 +7,7 @@
 
 int main() {
     const int sampleRate = 44100;
-    const double frequency = 440.0;
+    const double frequency = 1000.0;
     const double duration = 2.0;
     const double amplitude = 0.5;
     const double pi = 3.14159265358979323846;
