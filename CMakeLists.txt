@@ -14,3 +14,11 @@ target_link_libraries(gen_sine PRIVATE wavio)
 
 add_executable(fft_demo src/fft_demo.cpp)
 target_link_libraries(fft_demo PRIVATE wavio)
+
+add_library(dsp src/dsp.cpp)
+
+add_executable(gen_chirp src/gen_chirp.cpp)
+target_link_libraries(gen_chirp PRIVATE wavio)
+
+add_executable(spectro_text src/spectro_text.cpp)
+target_link_libraries(spectro_text PRIVATE wavio dsp)
