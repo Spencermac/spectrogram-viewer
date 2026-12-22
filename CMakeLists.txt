@@ -22,3 +22,11 @@ target_link_libraries(gen_chirp PRIVATE wavio)
 
 add_executable(spectro_text src/spectro_text.cpp)
 target_link_libraries(spectro_text PRIVATE wavio dsp)
+
+# Image output (uses the stb_image_write header in third_party/)
+add_library(imageout src/image.cpp)
+target_include_directories(imageout PRIVATE third_party)
+target_link_libraries(imageout PUBLIC dsp)
+
+add_executable(spectro_png src/spectro_png.cpp)
+target_link_libraries(spectro_png PRIVATE wavio dsp imageout)
